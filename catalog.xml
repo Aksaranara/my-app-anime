@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<catalog>
+  <anime>
+    <title>Наруто</title>
+    <studio>Pierrot</studio>
+    <year>2002</year>
+    <genre>Сёнэн</genre>
+    <episodes>720</episodes>
+  </anime>
+  <anime>
+    <title>Атака титанов</title>
+    <studio>Wit Studio</studio>
+    <year>2013</year>
+    <genre>Экшн</genre>
+    <episodes>87</episodes>
+  </anime>
+  <anime>
+    <title>Стальной алхимик: Brotherhood</title>
+    <studio>Bones</studio>
+    <year>2009</year>
+    <genre>Приключения</genre>
+    <episodes>64</episodes>
+  </anime>
+  <anime>
+    <title>Тетрадь смерти</title>
+    <studio>Madhouse</studio>
+    <year>2006</year>
+    <genre>Триллер</genre>
+    <episodes>37</episodes>
+  </anime>
+  <anime>
+    <title>Ван-Пис</title>
+    <studio>Toei Animation</studio>
+    <year>1999</year>
+    <genre>Приключения</genre>
+    <episodes>1100</episodes>
+  </anime>
+</catalog>
